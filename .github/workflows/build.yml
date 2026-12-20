@@ -34,6 +34,6 @@ jobs:
           push: true
           tags: |
             ghcr.io/lanark-house/chromium.bootc:latest
-            ghcr.io/lanark-house/chromium.bootc:stream9
+            ghcr.io/lanark-house/chromium.bootc:44
           provenance: true
           sbom: true
