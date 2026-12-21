@@ -1,8 +1,8 @@
-# Fedora bootc base image with Chromium.
+# Fedora IoT bootc base image with Chromium.
 # A base for bootc host images that need a browser: the Chromium layer
 # is committed here, on the GitHub arm64 runners, because it exceeds
 # the memory available to the GitLab kata job guests.
-FROM quay.io/fedora/fedora-bootc:44
+FROM quay.io/fedora/fedora-iot:45
 
 # Weak dependencies stay off: their packages (desktop portals, pipewire,
 # geoclue) are not used by a kiosk and only add layer size.
